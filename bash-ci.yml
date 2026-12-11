@@ -1,4 +1,15 @@
+name: devops ca2 CI/CD Pipeline
 
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.sh'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
 
 jobs:
   ci-bash:
