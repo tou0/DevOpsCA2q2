@@ -1,0 +1,49 @@
+  404  cd .github/workflows/
+  405  rm blank.yml 
+  406  git commit -m "removed useless file" 
+  407  ms
+  408  cd ../DevOpsCA2q1/
+  409  y
+  410  cd Downloads/DevOpsCA2q1/
+  411  git commit -m "error fix"
+  412  git pull
+  413  git commit -m "hm"
+  414  cat ../DevOps/cheatsheet_CA2.html | grep github-pages
+  415  nano hh
+  416  nano .github/workflows/cicd.yml 
+  417  nano index.html 
+  418  git commit -m "rerun job"
+  419  git poush
+  420  history | tail -n 50 > history.txt 
+  421  git add . 
+  422  git commit -m "updated history"
+  423  ls
+  424  ..
+  425  cd DevOpsCA2q2/
+  426  git commit -m "update hello.sh"
+  427  git commit -m "fix hello.sh"
+  428  git branch BASH-CI
+  429  git branch main 
+  430  git commit -m "Updated workflow"
+  431  git switch BASH-CI 
+  432  git push --set-upstream origin BASH-CI
+  433  nano .github/workflows/bash-ci.yml 
+  434  git commit -m "update workflow"
+  435  git commit -m "forgot to update workflow before creating the branch"
+  436  nano hello.sh 
+  437  git add .
+  438  git commit -m "update hello"
+  439  clear
+  440  git merge --help
+  441  git switch main 
+  442  git statu
+  443  git status
+  444  git commit
+  445  git config --global core.editor "nvim"
+  446  git merge BASH-CI 
+  447  git commit -m "merge"
+  448  git push
+  449  history 
+  450  history
+  451  whoami > Me.txt
+  452  history | tail -n 50 > history.txt
